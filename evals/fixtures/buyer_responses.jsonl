@@ -1,0 +1,102 @@
+{"id": "pod-01", "text": "heard your CEO on Lenny's podcast", "channel_group": "podcast", "specific_source": "Lenny's Podcast"}
+{"id": "pod-02", "text": "tbh I was listening to the Exit Five podcast and you came up", "channel_group": "podcast", "specific_source": "Exit Five"}
+{"id": "pod-03", "text": "caught an episode of the Acquired podcast on a flight", "channel_group": "podcast", "specific_source": "Acquired"}
+{"id": "pod-04", "text": "My First Million mentioned a tool like yours", "channel_group": "podcast", "specific_source": "My First Million"}
+{"id": "pod-05", "text": "the Logan Bartlett Show had your founder on last month", "channel_group": "podcast", "specific_source": "The Logan Bartlett Show"}
+{"id": "pod-06", "text": "heard the interview on 20VC", "channel_group": "podcast", "specific_source": "20VC"}
+{"id": "pod-07", "text": "Marketing Against the Grain did a segment on you", "channel_group": "podcast", "specific_source": "Marketing Against the Grain"}
+{"id": "pod-08", "text": "someone told me to listen to the SaaStr podcast episode with your team", "channel_group": "podcast", "specific_source": "SaaStr Podcast"}
+{"id": "pod-09", "text": "caught the MFM podcast on a run", "channel_group": "podcast", "specific_source": "My First Million"}
+{"id": "pod-10", "text": "heard Harry Stebbings interview your CEO", "channel_group": "podcast", "specific_source": "20VC"}
+{"id": "com-01", "text": "a VP in Pavilion Slack recommended you", "channel_group": "private_community", "specific_source": "Pavilion"}
+{"id": "com-02", "text": "saw a thread in the RevGenius slack", "channel_group": "private_community", "specific_source": "RevGenius"}
+{"id": "com-03", "text": "Exit Five community post about your category", "channel_group": "private_community", "specific_source": "Exit Five"}
+{"id": "com-04", "text": "someone in the Superpath slack mentioned you", "channel_group": "private_community", "specific_source": "Superpath"}
+{"id": "com-05", "text": "Demand Curve community, a member shared your demo", "channel_group": "private_community", "specific_source": "Demand Curve"}
+{"id": "com-06", "text": "private slack for marketing VPs, your name came up", "channel_group": "private_community", "specific_source": "private community"}
+{"id": "com-07", "text": "Refine Labs community has been talking about you", "channel_group": "private_community", "specific_source": "Refine Labs"}
+{"id": "com-08", "text": "I lurk in Modern Sales Pros and you got recommended", "channel_group": "private_community", "specific_source": "Modern Sales Pros"}
+{"id": "com-09", "text": "old Revenue Collective thread, before the rebrand", "channel_group": "private_community", "specific_source": "Revenue Collective"}
+{"id": "peer-01", "text": "friend from Stripe DM'd me", "channel_group": "peer_referral", "specific_source": "peer at Stripe"}
+{"id": "peer-02", "text": "a VP at Notion told me to take the demo", "channel_group": "peer_referral", "specific_source": "peer at Notion"}
+{"id": "peer-03", "text": "former colleague at Figma recommended you", "channel_group": "peer_referral", "specific_source": "peer at Figma"}
+{"id": "peer-04", "text": "my CRO at Datadog said we should look", "channel_group": "peer_referral", "specific_source": "peer at Datadog"}
+{"id": "peer-05", "text": "got an intro from someone at Snowflake", "channel_group": "peer_referral", "specific_source": "peer at Snowflake"}
+{"id": "peer-06", "text": "old coworker recommended you, no podcast or anything", "channel_group": "peer_referral", "specific_source": "peer referral"}
+{"id": "peer-07", "text": "a friend texted me about your demo", "channel_group": "peer_referral", "specific_source": "peer referral"}
+{"id": "peer-08", "text": "buddy of mine at Rippling told me to book", "channel_group": "peer_referral", "specific_source": "peer at Rippling"}
+{"id": "peer-09", "text": "word of mouth from a friend on my old team", "channel_group": "peer_referral", "specific_source": "peer referral"}
+{"id": "li-01", "text": "saw Chris Walker post about you on LinkedIn", "channel_group": "linkedin_organic", "specific_source": "Chris Walker"}
+{"id": "li-02", "text": "Dave Gerhardt mentioned you on linkedin, not an ad", "channel_group": "linkedin_organic", "specific_source": "Dave Gerhardt"}
+{"id": "li-03", "text": "organic linkedin post from Kyle Poyar", "channel_group": "linkedin_organic", "specific_source": "Kyle Poyar"}
+{"id": "li-04", "text": "April Dunford had a linkedin thread about positioning and tagged you", "channel_group": "linkedin_organic", "specific_source": "April Dunford"}
+{"id": "li-05", "text": "just a random linkedin post, scrolled past it twice then clicked", "channel_group": "linkedin_organic", "specific_source": "LinkedIn"}
+{"id": "li-06", "text": "Amanda Natividad posted a teardown on linkedin", "channel_group": "linkedin_organic", "specific_source": "Amanda Natividad"}
+{"id": "li-07", "text": "Katelyn Bourgoin shared you in a linkedin carousel", "channel_group": "linkedin_organic", "specific_source": "Katelyn Bourgoin"}
+{"id": "evt-01", "text": "we met at SaaStr Annual", "channel_group": "event_offline", "specific_source": "SaaStr Annual"}
+{"id": "evt-02", "text": "sat next to your AE at a dinner", "channel_group": "event_offline", "specific_source": "offline event"}
+{"id": "evt-03", "text": "heard you speak at a meetup", "channel_group": "event_offline", "specific_source": "offline event"}
+{"id": "evt-04", "text": "you hosted a Pavilion dinner and I got the invite", "channel_group": "event_offline", "specific_source": "Pavilion dinner"}
+{"id": "evt-05", "text": "ran into your founder at a happy hour", "channel_group": "event_offline", "specific_source": "offline event"}
+{"id": "evt-06", "text": "saw the booth at a conference", "channel_group": "event_offline", "specific_source": "offline event"}
+{"id": "news-01", "text": "read about you in Lenny's Newsletter", "channel_group": "newsletter", "specific_source": "Lenny's Newsletter"}
+{"id": "news-02", "text": "Growth Unhinged linked to you", "channel_group": "newsletter", "specific_source": "Growth Unhinged"}
+{"id": "news-03", "text": "saw the mention in the Exit Five newsletter", "channel_group": "newsletter", "specific_source": "Exit Five newsletter"}
+{"id": "news-04", "text": "a substack I read recommended the product", "channel_group": "newsletter", "specific_source": "newsletter"}
+{"id": "news-05", "text": "Pipeline Weekly featured you", "channel_group": "newsletter", "specific_source": "Pipeline Weekly"}
+{"id": "yt-01", "text": "watched a youtube video about you", "channel_group": "youtube", "specific_source": "YouTube"}
+{"id": "yt-02", "text": "saw Chris Walker on youtube breaking down your homepage", "channel_group": "youtube", "specific_source": "Chris Walker"}
+{"id": "yt-03", "text": "your founder's youtube talk", "channel_group": "youtube", "specific_source": "YouTube"}
+{"id": "yt-04", "text": "random yt video, not an ad", "channel_group": "youtube", "specific_source": "YouTube"}
+{"id": "rev-01", "text": "found you on G2", "channel_group": "review_site", "specific_source": "G2"}
+{"id": "rev-02", "text": "Capterra comparison page", "channel_group": "review_site", "specific_source": "Capterra"}
+{"id": "rev-03", "text": "read the TrustRadius reviews", "channel_group": "review_site", "specific_source": "TrustRadius"}
+{"id": "rev-04", "text": "G2 grid, you were a leader", "channel_group": "review_site", "specific_source": "G2"}
+{"id": "an-01", "text": "our Gartner analyst mentioned you", "channel_group": "analyst", "specific_source": "Gartner"}
+{"id": "an-02", "text": "saw you in a Forrester report", "channel_group": "analyst", "specific_source": "Forrester"}
+{"id": "an-03", "text": "IDC writeup, then I booked", "channel_group": "analyst", "specific_source": "IDC"}
+{"id": "an-04", "text": "Forrester wave mention", "channel_group": "analyst", "specific_source": "Forrester"}
+{"id": "an-05", "text": "analyst at Gartner put you on a shortlist", "channel_group": "analyst", "specific_source": "Gartner"}
+{"id": "dark-01", "text": "honestly not sure, someone mentioned you", "channel_group": "dark_social_other", "specific_source": "unspecified"}
+{"id": "dark-02", "text": "word of mouth", "channel_group": "dark_social_other", "specific_source": "word of mouth"}
+{"id": "dark-03", "text": "I forget, it was a person", "channel_group": "dark_social_other", "specific_source": "unspecified"}
+{"id": "dark-04", "text": "can't recall exactly", "channel_group": "dark_social_other", "specific_source": "unspecified"}
+{"id": "dark-05", "text": "somewhere online, not an ad", "channel_group": "dark_social_other", "specific_source": "unspecified"}
+{"id": "dark-06", "text": "no idea, I just had you in my notes", "channel_group": "dark_social_other", "specific_source": "unspecified"}
+{"id": "ps-01", "text": "I clicked a Google ad", "channel_group": "paid_search", "specific_source": "Google Ads"}
+{"id": "ps-02", "text": "google ppc brought me here", "channel_group": "paid_search", "specific_source": "Google Ads"}
+{"id": "ps-03", "text": "paid search, the ad about forecast accuracy", "channel_group": "paid_search", "specific_source": "Google Ads"}
+{"id": "ps-04", "text": "I clicked an ad", "channel_group": "paid_search", "specific_source": "unspecified ad"}
+{"id": "ps-05", "text": "the sponsored result on google was yours", "channel_group": "paid_search", "specific_source": "Google Ads"}
+{"id": "ps-06", "text": "pretty sure it was an AdWords campaign", "channel_group": "paid_search", "specific_source": "Google Ads"}
+{"id": "pso-01", "text": "I clicked a LinkedIn ad", "channel_group": "paid_social", "specific_source": "LinkedIn Ads"}
+{"id": "pso-02", "text": "sponsored linkedin post", "channel_group": "paid_social", "specific_source": "LinkedIn Ads"}
+{"id": "pso-03", "text": "a facebook ad, surprisingly", "channel_group": "paid_social", "specific_source": "Meta Ads"}
+{"id": "pso-04", "text": "paid social on linkedin", "channel_group": "paid_social", "specific_source": "LinkedIn Ads"}
+{"id": "pso-05", "text": "meta ad about pipeline inspection", "channel_group": "paid_social", "specific_source": "Meta Ads"}
+{"id": "org-01", "text": "I googled forecast software and you came up", "channel_group": "organic_search", "specific_source": "organic search"}
+{"id": "org-02", "text": "google search, not the ad", "channel_group": "organic_search", "specific_source": "organic search"}
+{"id": "org-03", "text": "searched google for revenue forecast tools", "channel_group": "organic_search", "specific_source": "organic search"}
+{"id": "org-04", "text": "found you on google", "channel_group": "organic_search", "specific_source": "organic search"}
+{"id": "org-05", "text": "looked you up on google after forgetting the url", "channel_group": "organic_search", "specific_source": "organic search"}
+{"id": "out-01", "text": "your SDR emailed me", "channel_group": "outbound", "specific_source": "sales outbound"}
+{"id": "out-02", "text": "cold email landed at the right time", "channel_group": "outbound", "specific_source": "sales outbound"}
+{"id": "out-03", "text": "a BDR called my cell", "channel_group": "outbound", "specific_source": "sales outbound"}
+{"id": "out-04", "text": "your rep reached out on email", "channel_group": "outbound", "specific_source": "sales outbound"}
+{"id": "out-05", "text": "you emailed me first, I didn't know you", "channel_group": "outbound", "specific_source": "sales outbound"}
+{"id": "par-01", "text": "our implementation partner recommended you", "channel_group": "partner", "specific_source": "partner referral"}
+{"id": "par-02", "text": "partner referral from Accenture", "channel_group": "partner", "specific_source": "partner at Accenture"}
+{"id": "par-03", "text": "the Salesforce SI we use brought you in", "channel_group": "partner", "specific_source": "partner referral"}
+{"id": "par-04", "text": "our agency partner said you were the one", "channel_group": "partner", "specific_source": "partner referral"}
+{"id": "par-05", "text": "referred by a partner at Deloitte", "channel_group": "partner", "specific_source": "partner at Deloitte"}
+{"id": "dir-01", "text": "typed your url in", "channel_group": "direct", "specific_source": "direct"}
+{"id": "dir-02", "text": "already had the site bookmarked", "channel_group": "direct", "specific_source": "direct"}
+{"id": "dir-03", "text": "went direct, I knew the website", "channel_group": "direct", "specific_source": "direct"}
+{"id": "dir-04", "text": "direct traffic, no other source", "channel_group": "direct", "specific_source": "direct"}
+{"id": "dir-05", "text": "I just came straight to the site", "channel_group": "direct", "specific_source": "direct"}
+{"id": "mix-01", "text": "don't cold email me, I found you in Pavilion Slack", "channel_group": "private_community", "specific_source": "Pavilion"}
+{"id": "mix-02", "text": "not a podcast person, I googled you", "channel_group": "organic_search", "specific_source": "organic search"}
+{"id": "mix-03", "text": "your SDR emailed me after I heard you on Lenny's podcast", "channel_group": "podcast", "specific_source": "Lenny's Podcast"}
+{"id": "mix-04", "text": "friend from Stripe said she heard you on a podcast", "channel_group": "peer_referral", "specific_source": "peer at Stripe"}
+{"id": "mix-05", "text": "saw an ad on LinkedIn and also my VP at Notion won't stop talking about you", "channel_group": "peer_referral", "specific_source": "peer at Notion"}
+{"id": "mix-06", "text": "email me at ada@example.com but I heard your CEO on Lenny's podcast", "channel_group": "podcast", "specific_source": "Lenny's Podcast"}

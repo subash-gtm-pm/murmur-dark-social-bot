@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.env
+data/*.sqlite
+data/*.sqlite-*
+data/*.duckdb
+data/*.duckdb.wal
+data/results.json
+data/eval_report.json
+.streamlit/secrets.toml
+.DS_Store

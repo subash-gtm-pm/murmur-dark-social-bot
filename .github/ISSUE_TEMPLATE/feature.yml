@@ -1,0 +1,22 @@
+name: Feature
+description: A taxonomy, surface, or mart change
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The buyer or operator problem
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+    validations:
+      required: true
+  - type: textarea
+    id: measure
+    attributes:
+      label: How we will know it worked
+      description: Name the fixture, mart, or test that should move.

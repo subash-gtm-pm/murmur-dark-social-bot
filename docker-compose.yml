@@ -1,0 +1,16 @@
+services:
+  murmur:
+    build: .
+    ports:
+      - "4317:4317"
+      - "4318:4318"
+    environment:
+      MURMUR_CLASSIFIER: rules
+      MURMUR_LLM_PROVIDER: mock
+      MURMUR_CRM_PROVIDER: mock
+      MURMUR_SIGNING_SECRET: dev-only-change-me
+      MURMUR_WEBHOOK_SECRET: dev-webhook-secret
+      MURMUR_PUBLIC_BASE_URL: http://127.0.0.1:4317
+      MURMUR_DASHBOARD_URL: http://127.0.0.1:4318
+      MURMUR_SURVEY_DELAY_SECONDS: "0"
+      MURMUR_REMINDER_DELAY_SECONDS: "259200"

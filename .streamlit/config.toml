@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#9a3412"
+backgroundColor = "#f4efe4"
+secondaryBackgroundColor = "#efe6d6"
+textColor = "#1c1915"
+font = "sans serif"
+
+[server]
+headless = true
+address = "0.0.0.0"
+port = 4318
+
+[browser]
+gatherUsageStats = false
