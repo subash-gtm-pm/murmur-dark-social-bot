@@ -1,7 +1,7 @@
 # Murmur
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB)
-![CI](https://img.shields.io/badge/CI-ruff%20%7C%20pytest%20%7C%20eval%20gate-2088FF)
+![CI](https://github.com/subash-gtm-pm/murmur-dark-social-bot/actions/workflows/ci.yml/badge.svg)
 ![DuckDB](https://img.shields.io/badge/warehouse-DuckDB-FFF000)
 ![License](https://img.shields.io/badge/license-MIT-22c55e)
 
