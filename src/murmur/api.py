@@ -41,6 +41,11 @@ def create_app(
             "and stores a normalized channel beside the CRM lead. "
             "The default process is offline: rules classifier, mock CRM."
         ),
+        # FastAPI 0.165 turns on OpenTelemetry by default. opentelemetry-api 1.46
+        # made LoggerProvider.get_logger keyword-only, and FastAPI still calls it
+        # positionally, which crashes every request. This service does not export
+        # traces; leave telemetry off until that pair is compatible.
+        telemetry={"tracing": False, "metrics": False, "logs": False},
     )
     origins = [item.strip() for item in active.cors_origins.split(",") if item.strip()]
     app.add_middleware(

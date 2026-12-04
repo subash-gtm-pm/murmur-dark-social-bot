@@ -1,7 +1,5 @@
 from pathlib import Path
 
-from tests.conftest import make_settings
-
 from murmur.classify.rules import RulesClassifier
 from murmur.clock import FrozenClock
 from murmur.crm.seed import AS_OF, build_book
@@ -15,6 +13,7 @@ from murmur.crm.writeback import (
 from murmur.db import Store
 from murmur.survey.service import SurveyService
 from murmur.warehouse.runner import SQL_DIR, query_mart, rebuild_warehouse
+from tests.helpers import make_settings
 
 
 def _insert_answered(
