@@ -158,6 +158,10 @@ _VAGUE: tuple[tuple[str, str, str, float], ...] = (
 
 
 def fold(text: str) -> str:
+    """Make aliases match despite apostrophes, 'DM'd', and punctuation.
+
+    Folding is for matching only. The stored quote keeps the scrubbed original.
+    """
     lowered = text.lower().replace("’", "'")
     lowered = _DM.sub(" dm ", lowered)
     lowered = _APOSTROPHE.sub("", lowered)
@@ -203,6 +207,11 @@ class Classification:
 
 
 def _confidence(score: float) -> float:
+    """Map rule score to a display rank, capped at 0.97.
+
+    A named entity (score 12) lands near 0.97 and a vague memory near 0.58.
+    The cap stays under 1 so a rule never looks like a calibrated probability.
+    """
     return round(min(0.97, 0.50 + score * 0.04), 2)
 
 
@@ -337,6 +346,11 @@ def _partner_hit(folded: str, base: list[Hit]) -> None:
 
 
 def _choose(hits: list[Hit]) -> Hit:
+    """Prefer the higher score, then the longer phrase, then the earlier one.
+
+    Longer span is why 'Pavilion dinner' beats the shorter 'Pavilion' alias
+    inside the same sentence.
+    """
     return max(hits, key=lambda hit: (hit.score, hit.span_len, -hit.start))
 
 

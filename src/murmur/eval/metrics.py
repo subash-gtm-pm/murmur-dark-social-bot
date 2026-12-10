@@ -35,6 +35,11 @@ def precision_recall_f1(
 
 
 def macro_f1(y_true: list[str], y_pred: list[str]) -> float:
+    """Average per-class F1 over labels that appear in the gold set.
+
+    Accuracy alone would hide a rare channel collapsing. Averaging only gold
+    labels means a class with four examples counts the same as one with ten.
+    """
     labels = sorted(set(y_true))
     if not labels:
         return 0.0

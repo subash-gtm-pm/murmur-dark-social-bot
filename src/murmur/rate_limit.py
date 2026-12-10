@@ -13,6 +13,7 @@ class RateLimiter:
         self._hits: dict[str, deque[float]] = defaultdict(deque)
 
     def allow(self, key: str, now: float | None = None) -> bool:
+        """Count accepted calls only, so a burst of 429s does not grow the window."""
         if self.limit <= 0:
             return True
         moment = time.monotonic() if now is None else now

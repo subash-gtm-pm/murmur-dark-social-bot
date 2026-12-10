@@ -129,6 +129,7 @@ def _deliver(
     opener: Any,
 ) -> tuple[str, str, dict[str, Any]]:
     provider = settings.crm_provider
+    # A selected provider with no token must not look like a successful push.
     if provider == "hubspot" and settings.hubspot_token:
         url, body = hubspot_request(settings.hubspot_base_url, lead_id, properties)
         _send(

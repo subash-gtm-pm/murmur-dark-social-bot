@@ -49,6 +49,11 @@ def run_eval(
     fixture_path: Path | None = None,
     threshold_path: Path | None = None,
 ) -> dict[str, Any]:
+    """Score the rules model only. A live LLM is not part of the gate.
+
+    The thresholds sit under a perfect score so one new awkward sentence does
+    not flake CI, and a broken class still fails it.
+    """
     fixtures = load_fixtures(fixture_path)
     thresholds = load_thresholds(threshold_path)
     classifier = RulesClassifier()

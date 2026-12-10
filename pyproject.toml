@@ -12,6 +12,7 @@ license = "MIT"
 authors = [{ name = "Subash S" }]
 dependencies = [
   "fastapi>=0.165.1",
+  "opentelemetry-api>=1.44,<1.46",
   "uvicorn>=0.32",
   "pydantic>=2.9",
   "duckdb>=1.1",

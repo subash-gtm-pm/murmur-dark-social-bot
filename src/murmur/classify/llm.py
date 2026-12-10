@@ -79,6 +79,12 @@ def _post(url: str, body: dict[str, Any], headers: dict[str, str], timeout: floa
 
 
 class LLMClassifier:
+    """Call a model only when configured. Any failure returns the rules answer.
+
+    The mock provider exists so the adapter shape can be tested with no network.
+    The eval gate never constructs this class.
+    """
+
     def __init__(self, settings: Settings, fallback: RulesClassifier | None = None) -> None:
         self.settings = settings
         self.fallback = fallback or RulesClassifier()

@@ -10,6 +10,7 @@ from murmur.errors import InvalidToken
 
 
 def sign_invitation(invitation_id: str, secret: str) -> str:
+    """Bind the invitation id to the secret so a guessed id cannot open a survey."""
     mac = hmac.new(
         secret.encode("utf-8"), invitation_id.encode("utf-8"), hashlib.sha256
     ).hexdigest()

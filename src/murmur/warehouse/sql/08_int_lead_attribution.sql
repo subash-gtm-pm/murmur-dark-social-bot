@@ -53,6 +53,8 @@ JOIN stg_crm_leads AS l ON l.lead_id = i.lead_id
 JOIN stg_crm_accounts AS a ON a.account_id = i.account_id
 LEFT JOIN int_response_classified AS rc ON rc.invitation_id = i.invitation_id
 LEFT JOIN stg_crm_opportunities AS o ON o.lead_id = i.lead_id
+-- One row per lead. If a lead ever has two opportunities, keep the larger
+-- amount so won ARR is not summed twice. The seeded book inserts one each.
 QUALIFY row_number() OVER (
   PARTITION BY i.lead_id
   ORDER BY COALESCE(o.amount_arr, 0) DESC, i.invitation_id

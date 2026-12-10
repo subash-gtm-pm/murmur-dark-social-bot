@@ -24,6 +24,10 @@ MARTS: tuple[str, ...] = (
 
 
 def rebuild_warehouse(settings: Settings) -> None:
+    """Replace the warehouse file so a partial rebuild cannot mix old marts.
+
+    DuckDB attaches SQLite read-only. Stop Streamlit first; it holds the file.
+    """
     settings.data_dir.mkdir(parents=True, exist_ok=True)
     if settings.warehouse_path.exists():
         settings.warehouse_path.unlink()

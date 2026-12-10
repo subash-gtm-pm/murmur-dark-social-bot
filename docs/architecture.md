@@ -1,5 +1,7 @@
 # Architecture
 
+The README section "How it works" names the same files in the order a request moves. This page is the grain, the state machine, and why there are two databases. Numbers in the README are the seed-11 print from `python -m murmur.demo`, not a second calculation.
+
 Murmur is one Python process family with two storage engines.
 
 | Piece | Role | Lives in |

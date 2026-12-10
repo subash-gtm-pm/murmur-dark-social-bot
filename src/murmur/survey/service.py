@@ -103,6 +103,11 @@ class SurveyService:
         medium: str | None,
         idempotency_key: str | None,
     ) -> dict[str, Any]:
+        """Create one invitation per lead. A retried webhook returns the first body.
+
+        A second event with a new key still returns the existing invitation
+        (`deduped`) so a signup and a demo booking do not send two surveys.
+        """
         if idempotency_key:
             prior = self.store.fetchone(
                 "SELECT body_json FROM idempotency_keys WHERE scope = ? AND idempotency_key = ?",
@@ -156,6 +161,11 @@ class SurveyService:
         return body
 
     def dispatch_due(self) -> dict[str, Any]:
+        """Send due surveys, then remind once.
+
+        The reminder query requires status `sent`. After the nudge the status
+        becomes `reminded`, so a second dispatch cannot nag the same buyer.
+        """
         now = self.clock.now()
         now_iso = to_iso(now)
         sent_ids: list[str] = []

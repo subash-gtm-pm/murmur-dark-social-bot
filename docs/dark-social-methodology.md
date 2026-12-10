@@ -1,5 +1,7 @@
 # Dark social methodology
 
+The figures a reader should quote are the ones in the README. They are the seed-11 print from `python -m murmur.demo` and the fixture score from `python -m murmur.eval`. This page is the labelling policy and what not to claim. Decisions are in `docs/decisions.md`.
+
 ## The claim this system will make
 
 A large share of B2B pipeline is created in places a pixel cannot see: a podcast in someone's headphones, a private Slack, a text from a former coworker. The CRM records the session that showed up later, which is often Direct or Organic. Murmur asks the buyer and stores the answer beside the pixel, then counts the dollars.
